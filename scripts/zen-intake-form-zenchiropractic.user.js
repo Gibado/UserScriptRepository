@@ -5,6 +5,8 @@
 // @description  Remember answers w/ Repeat + Clear buttons; add Complaint clears; reorder aggravates/relieves by category.
 // @match        https://zenchiropracticinc.janeapp.com/surveys/*
 // @run-at        document-start
+// @downloadURL  https://github.com/Gibado/UserScriptRepository/raw/master/scripts/zen-intake-form-zenchiropractic.user.js
+// @updateURL    https://github.com/Gibado/UserScriptRepository/raw/master/scripts/zen-intake-form-zenchiropractic.user.js
 // @grant        GM_addStyle
 // ==/UserScript==
 
